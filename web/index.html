@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>취준 노트</title>
+<meta name="description" content="공고와 지원 일정, 이력서, 자기소개서, 면접 답변을 기록하는 개인용 노트">
+<meta id="meta-robots" name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="취준 노트 · 포트폴리오">
+<meta property="og:description" content="채용 공고·지원 일정·이력서·자기소개서·면접 준비 및 공개 포트폴리오">
+<meta name="twitter:card" content="summary">
+
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20class%3D%22brand-mark%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M4%209.5Q4%206%207%205L21%201.7Q24%201%2024%204v22L7%2029Q4%2029%204%2026Z%22%20fill%3D%22%23f04e23%22%20opacity%3D%22.42%22%2F%3E%3Crect%20x%3D%226.5%22%20y%3D%226.5%22%20width%3D%2222.5%22%20height%3D%2223%22%20rx%3D%225%22%20fill%3D%22%23f04e23%22%2F%3E%3Cpath%20d%3D%22m12%2017%204%204%207.6-8.1%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+</head>
+<body>
+
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="sidebar" id="topbar">
+  <div class="brand">
+    <button class="plain-btn" type="button" id="menu-toggle" data-act="toggle-menu" aria-controls="tabbar" aria-expanded="false" aria-label="메뉴"></button>
+    <a class="wordmark" href="#/home"><svg viewBox="0 0 32 32" class="brand-mark" aria-hidden="true"><path d="M4 9.5Q4 6 7 5L21 1.7Q24 1 24 4v22L7 29Q4 29 4 26Z" fill="currentColor" opacity=".42"/><rect x="6.5" y="6.5" width="22.5" height="23" rx="5" fill="currentColor"/><path d="m12 17 4 4 7.6-8.1" fill="none" stroke="#fff" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="wordmark-text">취준 노트</span></a>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="메뉴"></nav>
+  <div class="account">
+    <button class="plain-btn" type="button" id="me-chip" aria-expanded="false" aria-controls="me-drawer" aria-label="내 정보">
+      <span id="avatar"></span><span id="me-chip-text">내 정보</span>
+    </button>
+    <button class="plain-btn" type="button" id="btn-theme"></button>
+  </div>
+  <div class="me-drawer" id="me-drawer" hidden></div>
+</header>
+
+<div class="notice-slot" id="notice-slot"></div>
+
+<div class="shell">
+  <main class="main" id="main" tabindex="-1">
+    <div class="note note-amber boot-fallback">
+      <div class="note-title">화면을 불러오지 못했습니다.</div>
+      <p>잠시 후 새로고침하거나 최신 브라우저에서 다시 열어 주세요.</p>
+      <p class="hint">로컬 파일로 직접 연 경우: <code>web</code> 폴더에서 <code>serve.ps1</code>을 실행해 <code>http://localhost:8787</code>로 엽니다.</p>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">
+  <button class="linkish" id="btn-backup" type="button">백업</button>
+  <a href="#/portfolio">포트폴리오</a>
+  <a href="#/dev">점검</a>
+  <span id="foot-note">이 브라우저에 저장</span>
+  <button class="linkish" id="btn-reset-sample" type="button">예제 관리</button>
+</footer>
+
+<div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+<div class="modal-root" id="modal-root"></div>
+
+<script type="module" src="src/main.js"></script>
+<noscript><p style="padding:24px">이 도구는 자바스크립트가 필요합니다.</p></noscript>
+</body>
+</html>

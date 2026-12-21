@@ -1,0 +1,4 @@
+# Vercel 에 올리지 않을 것 — 내 컴퓨터용 서버와 안내 문서
+serve.ps1
+serve.mjs
+*.md

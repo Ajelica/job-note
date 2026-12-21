@@ -1,0 +1,146 @@
+/* ============================================================
+   tokens.css — 디자인 토큰
+   ------------------------------------------------------------
+   의도를 가진 팔레트: 뼈흰색 종이 + 잉크 검정 + 신호 주황 하나.
+   파랑·보라 계열 포인트 색과 그라데이션은 쓰지 않습니다.
+   글꼴 스택 끝에도 Inter 를 두지 않습니다.
+   ============================================================ */
+
+:root {
+  /* ---- 면 ---- */
+  --paper:        #FAF9F7;
+  --surface:      #FFFFFF;
+  --surface-2:    #F5F5F4;
+  --surface-3:    #EDEAE4;
+
+  /* ---- 글자 ---- */
+  --ink:          #17181A;
+  --ink-2:        #5A5D63;
+  --ink-3:        #676D77;
+  --ink-on-fill:  #FFFFFF;
+
+  /* ---- 선 ---- */
+  --rule:         #E6E4DF;
+  --rule-strong:  #D2CFC7;
+
+  /* ---- 포인트 ---- */
+  --signal:       #F04E23;   /* 화면당 주요 동작 1개, D-day, 필수 표시 */
+  --signal-ink:   #C13A14;   /* 주황 글자를 종이 위에 올릴 때 (대비 확보) */
+  --signal-wash:  #FDEEE8;
+
+  --moss:         #1F6B4F;   /* 완료 · 합격 */
+  --moss-wash:    #E8F1ED;
+
+  --slate:        #3B4A5A;   /* 정보 · 보조 */
+  --slate-wash:   #ECEFF2;
+
+  --amber:        #8A5A00;   /* 확인 필요 */
+  --amber-wash:   #FBF1DC;
+
+  /* ---- 글꼴 ---- */
+  --font-head: "Wanted Sans Variable", "Wanted Sans", "Pretendard Variable", Pretendard,
+               system-ui, "Malgun Gothic", "맑은 고딕", sans-serif;
+  --font-body: "Pretendard Variable", Pretendard, system-ui,
+               "Malgun Gothic", "맑은 고딕", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+
+  --fs-xs:  13px;
+  --fs-sm:  14px;
+  --fs-md:  16px;
+  --fs-lg:  20px;
+  --fs-xl:  28px;
+  --fs-2xl: 40px;
+
+  /* ---- 간격 ---- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* ---- 반경 (의도적으로 다르게) ---- */
+  --r-panel:   12px;
+  --r-control:  6px;
+  --r-chip:    999px;
+  --r-table:     0;
+
+  /* ---- 치수 ---- */
+  --shell-max: 1180px;
+  --rail-w:     244px;
+  --topbar-h:    56px;
+
+  /* ---- 모션 ---- */
+  --ease: cubic-bezier(.2, .6, .3, 1);
+  --dur:  120ms;
+
+  color-scheme: light;
+}
+
+/* 다크 — 시스템 설정을 따르되, 사용자가 고르면 그 선택이 이깁니다. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:       #131415;
+    --surface:     #1B1D1F;
+    --surface-2:   #232628;
+    --surface-3:   #2C3033;
+
+    --ink:         #F2F1EE;
+    --ink-2:       #AAAEB4;
+    --ink-3:       #90959E;
+    --ink-on-fill: #17181A;
+
+    --rule:        #2C2F33;
+    --rule-strong: #3E4349;
+
+    --signal:      #FF6A43;
+    --signal-ink:  #FF8A69;
+    --signal-wash: #38211B;
+
+    --moss:        #6FBF9B;
+    --moss-wash:   #1B2A25;
+
+    --slate:       #9FB2C4;
+    --slate-wash:  #222A31;
+
+    --amber:       #E0B45F;
+    --amber-wash:  #2E2618;
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper:       #131415;
+  --surface:     #1B1D1F;
+  --surface-2:   #232628;
+  --surface-3:   #2C3033;
+
+  --ink:         #F2F1EE;
+  --ink-2:       #AAAEB4;
+  --ink-3:       #90959E;
+  --ink-on-fill: #17181A;
+
+  --rule:        #2C2F33;
+  --rule-strong: #3E4349;
+
+  --signal:      #FF6A43;
+  --signal-ink:  #FF8A69;
+  --signal-wash: #38211B;
+
+  --moss:        #6FBF9B;
+  --moss-wash:   #1B2A25;
+
+  --slate:       #9FB2C4;
+  --slate-wash:  #222A31;
+
+  --amber:       #E0B45F;
+  --amber-wash:  #2E2618;
+
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 1ms; }
+}

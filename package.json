@@ -1,0 +1,13 @@
+{
+  "name": "job-note",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-concurrency=1 --test-reporter=spec tests/*.test.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

@@ -1,0 +1,12 @@
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 도구가 만드는 폴더
+node_modules/
+.vercel/
+
+# 환경변수 파일
+.env
+.env.*
